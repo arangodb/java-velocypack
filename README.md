@@ -2,7 +2,7 @@
 
 # ArangoDB VelocyPack Java
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.arangodb/velocypack/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.arangodb/velocypack)
+[![Maven Central](https://img.shields.io/maven-central/v/com.arangodb/velocypack)](https://central.sonatype.com/artifact/com.arangodb/velocypack)
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/arangodb/java-velocypack/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/arangodb/java-velocypack/tree/main)
 
 Java implementation for [VelocyPack](https://github.com/arangodb/velocypack).
